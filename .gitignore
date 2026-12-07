@@ -1,0 +1,12 @@
+# Keep the original extracted composition locally.
+/01_Composition/LULU_Final_Composition/
+
+# Keep only ZIP archives from the separate object files folder.
+/02_Object_Files/*
+!/02_Object_Files/*.zip
+
+# Keep rendered frames locally.
+/03_Render_Video/frames/
+
+# macOS metadata
+.DS_Store
